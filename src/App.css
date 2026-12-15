@@ -38,6 +38,7 @@ body { color: var(--teks); background: #fff; line-height: 1.6; }
 .konten {
   display: grid; grid-template-columns: 260px 1fr; gap: 2.5rem;
   max-width: 1200px; margin: 0 auto; padding: 3rem 1.5rem;
+  scroll-margin-top: 3.5rem;
 }
 .sidebar { position: sticky; top: 5rem; align-self: start; }
 .sidebar h3 { margin-top: 0; }
