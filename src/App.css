@@ -86,9 +86,9 @@ input:focus { outline: 2px solid #58c4dc; outline-offset: 1px; }
 .pesan.sukses { background: #e3f6e8; color: #1c6b34; }
 .daftar-tugas { list-style: none; padding: 0; margin: 0; }
 .daftar-tugas li { display: flex; justify-content: space-between; align-items: center; padding: 0.4rem 0; border-bottom: 1px solid var(--garis); }
-.daftar-tugas label { display: flex; gap: 0.5rem; align-items: center; }
+.daftar-tugas label { display: flex; gap: 0.5rem; align-items: center; min-width: 0; overflow-wrap: anywhere; }
 .daftar-tugas li.selesai label { text-decoration: line-through; opacity: 0.6; }
-.hapus { background: transparent; color: #c0392b; font-size: 1.2rem; padding: 0 0.5rem; }
+.hapus { flex-shrink: 0; background: transparent; color: #c0392b; font-size: 1.2rem; padding: 0 0.5rem; }
 .hapus:hover:not(:disabled) { background: #fdecea; }
 
 .soal { border: 1px solid var(--garis); border-radius: 12px; padding: 1rem 1.2rem; margin: 0 0 1rem; }
