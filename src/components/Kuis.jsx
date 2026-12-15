@@ -36,6 +36,10 @@ export default function Kuis() {
                   onChange={() => setJawaban({ ...jawaban, [i]: j })}
                 />
                 {p}
+                {selesai && j === soal.jawaban && <span className="sr-only"> (jawaban benar)</span>}
+                {selesai && jawaban[i] === j && j !== soal.jawaban && (
+                  <span className="sr-only"> (jawabanmu salah)</span>
+                )}
               </label>
             );
           })}
