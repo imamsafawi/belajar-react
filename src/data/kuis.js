@@ -1,7 +1,7 @@
 const kuis = [
   {
-    pertanyaan: 'Apa yang dikembalikan oleh sebuah komponen React?',
-    pilihan: ['Angka', 'JSX (tampilan)', 'File CSS', 'Database'],
+    pertanyaan: 'Apa yang biasanya dikembalikan komponen React untuk menampilkan antarmuka?',
+    pilihan: ['Query SQL', 'JSX (tampilan)', 'File CSS', 'Database'],
     jawaban: 1,
   },
   {
